@@ -1,0 +1,23 @@
+{
+  "name": "campusdesk-evaluacion-react",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node iniciar.mjs",
+    "api": "node server/api.mjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "puesto": "node configurar-puesto.mjs",
+    "entrega": "node entregar-codigo.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "vite": "5.4.20"
+  }
+}

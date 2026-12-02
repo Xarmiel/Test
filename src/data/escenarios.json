@@ -1,0 +1,314 @@
+{
+  "A": {
+    "nombre": "Servicios universitarios",
+    "descripcion": "Atención y seguimiento de requerimientos del campus",
+    "registros": [
+      {
+        "id": "SC-2408",
+        "titulo": "Acceso a plataforma de cursos",
+        "area": "Tecnología",
+        "estado": "Pendiente",
+        "prioridad": "Alta",
+        "fecha": "30 oct 2026",
+        "responsable": "María Salas"
+      },
+      {
+        "id": "SC-2407",
+        "titulo": "Proyector del laboratorio B-204",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "29 oct 2026",
+        "responsable": "Luis Vega"
+      },
+      {
+        "id": "SC-2406",
+        "titulo": "Renovación de préstamo de libros",
+        "area": "Biblioteca",
+        "estado": "Resuelta",
+        "prioridad": "Baja",
+        "fecha": "29 oct 2026",
+        "responsable": "Ana Rojas"
+      },
+      {
+        "id": "SC-2405",
+        "titulo": "Validación de matrícula",
+        "area": "Servicios académicos",
+        "estado": "Pendiente",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Rosa Paredes"
+      },
+      {
+        "id": "SC-2404",
+        "titulo": "Actualización de contraseña",
+        "area": "Tecnología",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Pedro León"
+      },
+      {
+        "id": "SC-2403",
+        "titulo": "Computadora sin conexión de red",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "27 oct 2026",
+        "responsable": "Camila Soto"
+      },
+      {
+        "id": "SC-2402",
+        "titulo": "Reserva de sala de lectura",
+        "area": "Biblioteca",
+        "estado": "Pendiente",
+        "prioridad": "Baja",
+        "fecha": "27 oct 2026",
+        "responsable": "Daniel Ruiz"
+      },
+      {
+        "id": "SC-2401",
+        "titulo": "Constancia de estudios",
+        "area": "Servicios académicos",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "26 oct 2026",
+        "responsable": "Andrea Torres"
+      }
+    ]
+  },
+  "B": {
+    "nombre": "Recursos de laboratorio",
+    "descripcion": "Atención de reservas y equipamiento universitario",
+    "registros": [
+      {
+        "id": "SC-2508",
+        "titulo": "Reserva de laboratorio de redes",
+        "area": "Tecnología",
+        "estado": "Pendiente",
+        "prioridad": "Alta",
+        "fecha": "30 oct 2026",
+        "responsable": "María Salas"
+      },
+      {
+        "id": "SC-2507",
+        "titulo": "Equipo de proyección del aula A-301",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "29 oct 2026",
+        "responsable": "Luis Vega"
+      },
+      {
+        "id": "SC-2506",
+        "titulo": "Devolución de material bibliográfico",
+        "area": "Biblioteca",
+        "estado": "Resuelta",
+        "prioridad": "Baja",
+        "fecha": "29 oct 2026",
+        "responsable": "Ana Rojas"
+      },
+      {
+        "id": "SC-2505",
+        "titulo": "Revisión de horario de prácticas",
+        "area": "Servicios académicos",
+        "estado": "Pendiente",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Rosa Paredes"
+      },
+      {
+        "id": "SC-2504",
+        "titulo": "Cambio de acceso al campus virtual",
+        "area": "Tecnología",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Pedro León"
+      },
+      {
+        "id": "SC-2503",
+        "titulo": "Impresora del laboratorio de software",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "27 oct 2026",
+        "responsable": "Camila Soto"
+      },
+      {
+        "id": "SC-2502",
+        "titulo": "Préstamo de sala para investigación",
+        "area": "Biblioteca",
+        "estado": "Pendiente",
+        "prioridad": "Baja",
+        "fecha": "27 oct 2026",
+        "responsable": "Daniel Ruiz"
+      },
+      {
+        "id": "SC-2501",
+        "titulo": "Registro de constancia académica",
+        "area": "Servicios académicos",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "26 oct 2026",
+        "responsable": "Andrea Torres"
+      }
+    ]
+  },
+  "C": {
+    "nombre": "Biblioteca y aprendizaje",
+    "descripcion": "Gestión de recursos y trámites de estudio",
+    "registros": [
+      {
+        "id": "SC-2608",
+        "titulo": "Consulta de acceso a biblioteca digital",
+        "area": "Tecnología",
+        "estado": "Pendiente",
+        "prioridad": "Alta",
+        "fecha": "30 oct 2026",
+        "responsable": "María Salas"
+      },
+      {
+        "id": "SC-2607",
+        "titulo": "Pantalla interactiva del salón C-102",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "29 oct 2026",
+        "responsable": "Luis Vega"
+      },
+      {
+        "id": "SC-2606",
+        "titulo": "Extensión de préstamo de textos",
+        "area": "Biblioteca",
+        "estado": "Resuelta",
+        "prioridad": "Baja",
+        "fecha": "29 oct 2026",
+        "responsable": "Ana Rojas"
+      },
+      {
+        "id": "SC-2605",
+        "titulo": "Solicitud de revisión de créditos",
+        "area": "Servicios académicos",
+        "estado": "Pendiente",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Rosa Paredes"
+      },
+      {
+        "id": "SC-2604",
+        "titulo": "Restablecimiento de cuenta estudiantil",
+        "area": "Tecnología",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Pedro León"
+      },
+      {
+        "id": "SC-2603",
+        "titulo": "Teclado defectuoso en sala informática",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "27 oct 2026",
+        "responsable": "Camila Soto"
+      },
+      {
+        "id": "SC-2602",
+        "titulo": "Asignación de cubículo de estudio",
+        "area": "Biblioteca",
+        "estado": "Pendiente",
+        "prioridad": "Baja",
+        "fecha": "27 oct 2026",
+        "responsable": "Daniel Ruiz"
+      },
+      {
+        "id": "SC-2601",
+        "titulo": "Emisión de historial de notas",
+        "area": "Servicios académicos",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "26 oct 2026",
+        "responsable": "Andrea Torres"
+      }
+    ]
+  },
+  "D": {
+    "nombre": "Soporte académico",
+    "descripcion": "Incidencias y trámites universitarios",
+    "registros": [
+      {
+        "id": "SC-2708",
+        "titulo": "Habilitación de correo institucional",
+        "area": "Tecnología",
+        "estado": "Pendiente",
+        "prioridad": "Alta",
+        "fecha": "30 oct 2026",
+        "responsable": "María Salas"
+      },
+      {
+        "id": "SC-2707",
+        "titulo": "Reserva de proyector móvil",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "29 oct 2026",
+        "responsable": "Luis Vega"
+      },
+      {
+        "id": "SC-2706",
+        "titulo": "Préstamo de material de consulta",
+        "area": "Biblioteca",
+        "estado": "Resuelta",
+        "prioridad": "Baja",
+        "fecha": "29 oct 2026",
+        "responsable": "Ana Rojas"
+      },
+      {
+        "id": "SC-2705",
+        "titulo": "Actualización de datos de matrícula",
+        "area": "Servicios académicos",
+        "estado": "Pendiente",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Rosa Paredes"
+      },
+      {
+        "id": "SC-2704",
+        "titulo": "Activación de usuario en plataforma",
+        "area": "Tecnología",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "28 oct 2026",
+        "responsable": "Pedro León"
+      },
+      {
+        "id": "SC-2703",
+        "titulo": "Reparación de PC del aula D-105",
+        "area": "Laboratorios",
+        "estado": "En proceso",
+        "prioridad": "Alta",
+        "fecha": "27 oct 2026",
+        "responsable": "Camila Soto"
+      },
+      {
+        "id": "SC-2702",
+        "titulo": "Reserva de espacio para exposición",
+        "area": "Biblioteca",
+        "estado": "Pendiente",
+        "prioridad": "Baja",
+        "fecha": "27 oct 2026",
+        "responsable": "Daniel Ruiz"
+      },
+      {
+        "id": "SC-2701",
+        "titulo": "Solicitud de certificado de alumno",
+        "area": "Servicios académicos",
+        "estado": "Resuelta",
+        "prioridad": "Media",
+        "fecha": "26 oct 2026",
+        "responsable": "Andrea Torres"
+      }
+    ]
+  }
+}

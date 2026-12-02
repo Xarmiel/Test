@@ -1,0 +1,19 @@
+CAMPUSDESK · EXAMEN FINAL · 60 MINUTOS
+
+1) Abre esta carpeta (donde está package.json) en VS Code.
+2) Asigna el número de puesto que te indique el docente con: npm run puesto -- NUMERO
+   Ejemplo: npm run puesto -- 12 (asigna automáticamente A, B, C o D).
+3) Instala dependencias si hacen falta: npm install
+4) Comprueba tu variante en variante.json y en la barra superior de la web.
+   La variante debe coincidir con la asignación por puesto; no la cambies.
+5) Inicia el proyecto: npm run dev
+6) Abre la URL indicada por Vite y pulsa «Guía del examen».
+7) Trabaja en los archivos señalados; 5 preguntas, 20 puntos.
+8) Guarda todo. Si la app deja de abrir, usa GUIA_VISUAL_SIN_REACT.html.
+9) SOLO si el docente solicita una copia para recoger el examen, guarda y ejecuta:
+   npm run entrega -- CODIGO NUMERO "RUTA_DESTINO"
+   Ejemplo: npm run entrega -- 12345678 12 "E:\ENTREGAS"
+   El comando guarda una carpeta con código y configuración, sin node_modules.
+
+Consulta de proyectos anteriores solo si coordinación la autoriza expresamente.
+Sin IA ni ayuda de terceros. No cambies la variante que corresponde a tu puesto.
